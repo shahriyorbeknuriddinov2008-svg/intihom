@@ -1,0 +1,62 @@
+.aa{
+  text-align: center;
+color: white;    
+background-color: green;
+
+
+
+}
+.ss{
+height: ;
+
+
+
+
+}
+
+.qq{
+width: 30%;
+
+}
+
+.ee{
+width: 30%;
+height: 70px;
+}
+
+.ff{
+background-color: green;
+width: 10%;
+color: white;
+}
+
+.zz{
+background-color: antiquewhite;
+
+}
+
+.ll{
+height: 250px;
+border-radius: 10px;
+
+}
+.yy{
+    border-collapse: collapse;
+width: 100%;
+border: 1px;
+height: 150px;
+}
+td{
+    border: solid black 1px;
+}
+th{
+    border: solid black 1px;
+}
+.uu{
+    background-color: antiquewhite;
+}
+.xx{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
